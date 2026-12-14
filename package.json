@@ -10,6 +10,7 @@
     "dev:anywhere": "node scripts/start-anywhere.mjs",
     "tunnel": "node scripts/tunnel-dev.mjs",
     "build": "next build",
+    "start": "next start -H 0.0.0.0 -p $PORT",
     "start:prod": "NODE_ENV=production next start",
     "start:cluster": "node scripts/cluster.mjs",
     "lint": "next lint",
