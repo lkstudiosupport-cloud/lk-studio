@@ -9,7 +9,7 @@ import type { CapacitorConfig } from "@capacitor/cli";
  *   2. Set CAPACITOR_SERVER_URL=http://YOUR_PC_IP:3000
  *   3. npm run cap:sync && npm run build:apk
  *
- * Production: CAPACITOR_SERVER_URL=https://lk-studio-1.onrender.com
+ *  * Production: CAPACITOR_SERVER_URL=https://lk-studio-git-30973832747.asia-south1.run.app
  */
 const serverUrl = process.env.CAPACITOR_SERVER_URL;
 
